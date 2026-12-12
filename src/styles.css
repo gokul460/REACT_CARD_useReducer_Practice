@@ -1,0 +1,18 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.card{
+  width:200px;
+  height: 200px;
+  background-color: rgb(186, 149, 221);
+  border-radius: 20%;
+  padding-top: 10px;
+}
+
+.container{
+  display: grid;
+  grid-template-columns: repeat(3, [col-start] 1fr);
+  row-gap: 10px;
+}
